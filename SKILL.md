@@ -25,17 +25,18 @@ This skill standardizes **art direction, character consistency, frame-by-frame c
 
 ---
 
-## 2. Locked Character Bible (MC & FMC)
+## 2. Locked Character Bible (MC, FMC & Narrator Black Cat)
 
 Do **not** invent new random protagonists. Always use the locked designs stored in `assets/`:
 
-| Character | Reference Sheet | Stages & Height | Signature Outfit & Features | Companion |
-| :--- | :--- | :--- | :--- | :--- |
-| **MC (Male)** | [MC_2K.png](assets/MC_2K.png) | Child (8–11), Teen (13–17), Adult (18+, `169 cm`) | Dark charcoal angular messy hair, muted teal-blue collared shirt, dark charcoal shorts/trousers, brown crossbody bag (Teen/Adult), rectangular coral blush | **Black Cat** (red collar, amber-gold eye rings) |
-| **FMC (Female)** | [FMC_2K.png](assets/FMC_2K.png) | Child (8–11), Teen (13–17), Adult (18+, `158 cm`) | Warm brown angular hair with pink-yellow flower clip, pastel pink collared top, denim-blue shorts/wide-leg pants, cream tote bag (Teen/Adult), rectangular coral blush | **White Cat** (red collar, sky-blue eye rings) |
+| Character | Reference Sheet | Role & Stages | Signature Outfit & Features |
+| :--- | :--- | :--- | :--- |
+| **Black Cat (Narrator / Viewer Avatar)** | [MC_2K.png](assets/MC_2K.png) | **4th-Wall-Breaking Host & Narrator** | Charcoal-black angular paper-cut cat, red collar, amber-gold eye rings. **Only the Narrator speaks** (as the Black Cat's voice). Lives on the **top-most z-layer (`zIndex: 100+`)** above panels, dividers, and HUDs: walks across split-screen dividers to shift focus, paws/swats HUD meters, and drags paper backdrops as transitions. |
+| **MC (Male)** | [MC_2K.png](assets/MC_2K.png) | **Silent Protagonist** — Child (8–11), Teen (13–17), Adult (18+, `169 cm`) | Dark charcoal angular messy hair, muted teal-blue collared shirt, dark charcoal shorts/trousers, brown crossbody bag (Teen/Adult), rectangular coral blush. Reacts silently via the 9 expressions & body language. |
+| **FMC (Female)** | [FMC_2K.png](assets/FMC_2K.png) | **Silent Protagonist** — Child (8–11), Teen (13–17), Adult (18+, `158 cm`) | Warm brown angular hair with pink-yellow flower clip, pastel pink collared top, denim-blue shorts/wide-leg pants, cream tote bag (Teen/Adult), rectangular coral blush. Reacts silently; paired with silent **White Cat** (red collar, sky-blue eye rings) when needed. |
 
 - Both sheets include **4-angle turnarounds** (`Front`, `Left`, `Back`, `Right`), **9 core expressions** (neutral, happy, surprised `!`, sad/tears, sleepy `zZ`, confused `?`, shocked `!!`, angry, cheerful `♪`), and **color swatches**.
-- Supporting adults/authority figures (doctors, scientists, crowds) should use simplified angular geometric paper silhouettes in muted tones so MC/FMC always pop.
+- **Voice Rule:** MC, FMC, and White Cat **never speak** (silent expressive acting + SFX only). Supporting/background characters may speak when needed. The **Black Cat** is the sole Narrator interacting directly with MC/FMC and the viewer.
 
 ---
 
